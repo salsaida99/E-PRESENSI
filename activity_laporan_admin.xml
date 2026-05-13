@@ -1,0 +1,75 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.idaoktavia.absensidosen.LaporanAbsensiAdmin">
+
+    <ImageView
+                android:id="@+id/imageView1"
+                android:layout_width="match_parent"
+                android:layout_height="85dp"
+                android:layout_centerHorizontal="true"
+                android:scaleType="fitXY"
+                android:src="@drawable/nameapps2"
+                android:visibility="visible"
+                android:contentDescription="logo" />
+
+
+    <Button
+        android:layout_column="1"
+        android:id="@+id/bt_datepicker1"
+        android:text="Date"
+        android:layout_below="@+id/imageView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <TextView
+        android:id="@+id/tv_dateresult1"
+        android:layout_below="@+id/bt_datepicker1"
+        android:gravity="center"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="20dp"
+        android:layout_gravity="left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:text="" />
+    <TextView
+        android:id="@+id/txtSampai"
+        android:text="Sampai"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:padding="20dp"
+        android:gravity="center"
+        android:layout_below="@+id/tv_dateresult1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <Button
+
+        android:id="@+id/bt_datepicker2"
+        android:text="Date"
+        android:layout_below="@+id/txtSampai"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <TextView
+        android:id="@+id/tv_dateresult2"
+        android:layout_below="@+id/bt_datepicker2"
+        android:gravity="center"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="20dp"
+        android:layout_gravity="left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:text="" />
+
+    <Button
+        android:id="@+id/btdownload"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Download Laporan Excel"
+        android:layout_below="@+id/tv_dateresult2"
+        android:gravity="center" />
+</RelativeLayout>

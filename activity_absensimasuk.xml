@@ -1,0 +1,84 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.idaoktavia.absensidosen.AbsensiMasuk">
+
+    <ImageView
+                android:id="@+id/imageView1"
+                android:layout_width="match_parent"
+                android:layout_height="85dp"
+                android:layout_centerHorizontal="true"
+                android:scaleType="fitXY"
+                android:src="@drawable/nameapps2"
+                android:visibility="visible"
+                android:contentDescription="logo" />
+
+    <TextView
+        android:id="@+id/textNamaKaryawan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/imageView1"
+        android:layout_marginRight="0dp"
+        android:text="Nama"
+        android:textColor="#020202"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/textJabatanKaryawan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textNamaKaryawan"
+        android:text="Jabatan"
+        android:textColor="#020202"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textJabatanKaryawan"
+        android:text="Hari"
+        android:textColor="#040404"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textView2"
+        android:text="Tanggal Presensi"
+        android:textColor="#040404"
+        android:textSize="16sp" />
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textView4"
+        android:text=""
+        android:textColor="#040404"
+        android:textSize="16sp" />
+
+
+
+        <Spinner
+            android:id="@+id/statusAbsensi"
+            android:layout_width="match_parent"
+            android:layout_below="@+id/textView3"
+            android:inputType="textPersonName"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true" />
+
+            <Button
+                android:id="@+id/buttonsimpan"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_below="@+id/statusAbsensi"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="10dp"
+                android:text="Simpan Absensi Masuk" />
+
+
+
+    </RelativeLayout>

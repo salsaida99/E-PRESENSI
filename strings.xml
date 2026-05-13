@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Absensi Dosen QR-Code</string>
+        <!-- TODO: Remove or change this placeholder text -->
+
+    <string name="hint_hp">ID Karyawan</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_link_to_register">Belum pernah mendaftar? Hubungi Admin HRD.</string>
+    <string-array name="names">
+            <item>Pilih Status Absensi</item>
+            <item>Hadir</item>
+            <item>Ijin</item>
+            <item>Sakit</item>
+        </string-array>
+    <string-array name="matkul">
+        <item>Pilih Matakuliah</item>
+        <item>Kebijakan dan Politik Pendidikan</item>
+        <item>Metode Penelitian Pengembangan (R&amp;D)</item>
+        <item>Pemikiran Pendidikan Islam</item>
+        <item>Ulumul Hadist</item>
+        <item>Manajemen Supervisi dan Monitoring Pendidikan</item>
+        <item>Kepemimpinan Pendidikan Islam</item>
+        <item>Bahasa Inggris</item>
+        <item>Ulumul Qur\'an</item>
+        <item>Bahasa Arab</item>
+        <item>Akutansi</item>
+        <item>Manajemen Kurikulum dan Pembelajaran</item>
+        <item>Metode Penelitian Kualitatif</item>
+        <item>Fiqih</item>
+    </string-array>
+    <string-array name="hari">
+        <item>Pilih Hari</item>
+        <item>Sabtu</item>
+        <item>Minggu</item>
+        <item>Senin</item>
+        <item>Selasa</item>
+        <item>Rabu</item>
+        <item>Kamis</item>
+        <item>Jum\'at</item>
+    </string-array>
+    <string-array name="semester">
+        <item>Pilih Semester</item>
+        <item>Ganjil</item>
+        <item>Genap</item>
+    </string-array>
+    <string-array name="jamkul">
+        <item>Pilih Jam</item>
+        <item>08.00-09.45</item>
+        <item>09.45-11.30</item>
+        <item>12.00-13.45</item>
+        <item>13.00-14.45</item>
+        <item>13.45-15.30</item>
+        <item>14.45-16.30</item>
+        <item>15.45-17.30</item>
+        <item>16.45-18.30</item>
+        <item>18.30-20.15</item>
+    </string-array>
+    <string-array name="dosenkul">
+        <item>Pilih Dosen</item>
+        <item>Juli Amaliya Nasucha, M.Pd.I</item>
+        <item>Ammar Zainuddin, M.Pd.I</item>
+        <item>Dr. H. M. Afif Zamroni, Lc, M.E.I</item>
+        <item>Dr. Ainur Rofiq, S.Pd, M.Pd.I</item>
+        <item>Ari Kartiko, M.M.</item>
+        <item>Dr. Rahmat, M.Pd.I</item>
+        <item>Dr. Barnoto, M.Pd.I</item>
+        <item>Dr. H. Zakariyah, M.Pd.I</item>
+        <item>Dr. H. Masyhadi, MAg</item>
+    </string-array>
+    <string-array name="statuskar">
+        <item>Pilih Status Karyawan</item>
+        <item>Tetap</item>
+        <item>Tidak Tetap</item>
+    </string-array>
+        <string name="action_settings">Settings</string>
+    <!--ca-app-pub-3940256099942544/1033173712-->
+    </resources>

@@ -1,0 +1,105 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.idaoktavia.absensidosen.Karyawan">
+
+    <ImageView
+        android:id="@+id/imageView1"
+        android:layout_width="match_parent"
+        android:layout_height="85dp"
+        android:layout_centerHorizontal="true"
+        android:scaleType="fitXY"
+        android:src="@drawable/nameapps2"
+        android:visibility="visible"
+        android:contentDescription="logo" />
+
+    <TextView
+        android:id="@+id/textIDKaryawan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/imageView1"
+        android:layout_marginRight="0dp"
+        android:text="ID Karyawan"
+        android:textColor="#020202"
+        android:textSize="16sp" />
+    <EditText
+        android:id="@+id/editIDKaryawan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textIDKaryawan"
+        android:layout_marginRight="0dp"
+        android:text=""
+        android:textColor="#020202"
+        android:textSize="16sp" />
+    <TextView
+        android:id="@+id/textNamaKaryawan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/editIDKaryawan"
+        android:layout_marginRight="0dp"
+        android:text="Nama Karyawan"
+        android:textColor="#020202"
+        android:textSize="16sp" />
+    <EditText
+        android:id="@+id/editNamaKaryawan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textNamaKaryawan"
+        android:layout_marginRight="0dp"
+        android:text=""
+        android:textColor="#020202"
+        android:textSize="16sp" />
+    <TextView
+        android:id="@+id/textJabatanKaryawan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/editNamaKaryawan"
+        android:text="Jabatan"
+        android:textColor="#020202"
+        android:textSize="16sp" />
+    <EditText
+        android:id="@+id/editJabatanKaryawan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textJabatanKaryawan"
+        android:layout_marginRight="0dp"
+        android:text=""
+        android:textColor="#020202"
+        android:textSize="16sp" />
+
+    <Spinner
+        android:id="@+id/pilihStatusKaryawan"
+        android:layout_width="match_parent"
+        android:layout_below="@+id/editJabatanKaryawan"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true" />
+    <TextView
+        android:id="@+id/textUPPS"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/pilihStatusKaryawan"
+        android:text="UPPS"
+        android:textColor="#020202"
+        android:textSize="16sp" />
+    <EditText
+        android:id="@+id/editUPPS"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textUPPS"
+        android:layout_marginRight="0dp"
+        android:text=""
+        android:textColor="#020202"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/buttonsimpan"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_below="@+id/editUPPS"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:text="Simpan Karyawan" />
+
+</RelativeLayout>

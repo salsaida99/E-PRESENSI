@@ -1,0 +1,38 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.idaoktavia.absensidosen.LaporanJadwalAdmin">
+
+    <ImageView
+        android:id="@+id/imageView1"
+        android:layout_width="match_parent"
+        android:layout_height="85dp"
+        android:layout_centerHorizontal="true"
+        android:scaleType="fitXY"
+        android:src="@drawable/nameapps2"
+        android:visibility="visible"
+        android:contentDescription="logo" />
+    <Spinner
+        android:id="@+id/pilihSemester"
+        android:layout_width="match_parent"
+        android:layout_below="@+id/imageView1"
+        android:inputType="textPersonName"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true" />
+    <Button
+        android:id="@+id/btdownload"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Download Laporan Jadwal Excel"
+        android:layout_below="@+id/pilihSemester"
+        android:gravity="center" />
+
+    <ListView
+        android:id="@+id/listview1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/btdownload" />
+
+</RelativeLayout>

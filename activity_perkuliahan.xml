@@ -1,0 +1,97 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.idaoktavia.absensidosen.Perkuliahan">
+
+    <ImageView
+                android:id="@+id/imageView1"
+                android:layout_width="match_parent"
+                android:layout_height="85dp"
+                android:layout_centerHorizontal="true"
+                android:scaleType="fitXY"
+                android:src="@drawable/nameapps2"
+                android:visibility="visible"
+                android:contentDescription="logo" />
+
+    <TextView
+        android:id="@+id/textNamaKaryawan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/imageView1"
+        android:layout_marginRight="0dp"
+        android:text="Dosen Pengampu"
+        android:textColor="#020202"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/textMatakuliah"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textNamaKaryawan"
+        android:text="Matakuliah"
+        android:textColor="#020202"
+        android:textSize="16sp" />
+    <Spinner
+        android:id="@+id/pilihMatakuliah"
+        android:layout_width="match_parent"
+        android:layout_below="@+id/textMatakuliah"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true" />
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/pilihMatakuliah"
+        android:text="Hari"
+        android:textColor="#040404"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textView2"
+        android:text="Tanggal Perkuliahan"
+        android:textColor="#040404"
+        android:textSize="16sp" />
+
+    <Spinner
+        android:id="@+id/pilihJam"
+        android:layout_width="match_parent"
+        android:layout_below="@+id/textView4"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true" />
+    <Spinner
+        android:id="@+id/pilihSemester"
+        android:layout_width="match_parent"
+        android:layout_below="@+id/pilihJam"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true" />
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/pilihSemester"
+        android:text="Keterangan/Uraian Materi"
+        android:textColor="#040404"
+        android:textSize="16sp" />
+    <EditText
+                android:id="@+id/textKeterangan"
+                android:layout_below="@+id/textView5"
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:ems="10"
+                android:gravity="start|top"
+                android:inputType="textMultiLine"/>
+
+    <Button
+                android:id="@+id/buttonsimpan"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_below="@+id/textKeterangan"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="10dp"
+                android:text="Simpan Perkuliahan" />
+
+</RelativeLayout>

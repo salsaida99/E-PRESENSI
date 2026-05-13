@@ -1,0 +1,61 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.idaoktavia.absensidosen.JadwalKuliah">
+
+    <ImageView
+        android:id="@+id/imageView1"
+        android:layout_width="match_parent"
+        android:layout_height="85dp"
+        android:layout_centerHorizontal="true"
+        android:scaleType="fitXY"
+        android:src="@drawable/nameapps2"
+        android:visibility="visible"
+        android:contentDescription="logo" />
+    <Spinner
+        android:id="@+id/pilihMatakuliah"
+        android:layout_width="match_parent"
+        android:layout_below="@+id/imageView1"
+        android:inputType="textPersonName"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true" />
+    <Spinner
+        android:id="@+id/pilihHari"
+        android:layout_width="match_parent"
+        android:layout_below="@+id/pilihMatakuliah"
+        android:inputType="textPersonName"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true" />
+    <Spinner
+        android:id="@+id/pilihJam"
+        android:layout_width="match_parent"
+        android:layout_below="@+id/pilihHari"
+        android:inputType="textPersonName"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true" />
+    <Spinner
+        android:id="@+id/pilihSemester"
+        android:layout_width="match_parent"
+        android:layout_below="@+id/pilihJam"
+        android:inputType="textPersonName"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true" />
+    <Spinner
+        android:id="@+id/pilihDosen"
+        android:layout_width="match_parent"
+        android:layout_below="@+id/pilihSemester"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true" />
+
+    <Button
+        android:id="@+id/buttonsimpan"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_below="@+id/pilihDosen"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:text="Simpan Jadwal Kuliah" />
+
+</RelativeLayout>

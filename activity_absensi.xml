@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.idaoktavia.absensidosen.Absensi">
+    <ImageView
+        android:id="@+id/imageView1"
+        android:layout_width="match_parent"
+        android:layout_height="85dp"
+        android:layout_centerHorizontal="true"
+        android:scaleType="fitXY"
+        android:src="@drawable/nameapps2"
+        android:visibility="visible"
+        android:contentDescription="logo" />
+
+    <TextView
+        android:id="@+id/labelText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="185dp"
+        android:text="Scanning ID Card Dosen"
+        android:textSize="22sp"
+        android:textColor="#0044ff"
+        />
+    <TextView
+        android:id="@+id/labelText2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="225dp"
+        android:text="Attendance Status"
+        android:textSize="22sp"
+        android:textColor="#0044ff"
+        />
+
+    <EditText
+        android:id="@+id/labelCopy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/labelText2"
+        android:layout_centerHorizontal="true"
+        android:textColor="#444444"
+        android:textSize="15sp"
+        android:visibility="visible"
+        tools:text="KOSONG" />
+
+    <Button
+        android:id="@+id/buttonStart"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Scan QR-Code for Absence"
+        android:onClick="onClick"
+        android:layout_below="@+id/labelCopy"
+        android:layout_centerHorizontal="true" />
+
+</RelativeLayout>
